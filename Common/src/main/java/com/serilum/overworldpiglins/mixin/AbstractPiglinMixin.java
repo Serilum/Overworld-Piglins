@@ -17,6 +17,9 @@ public class AbstractPiglinMixin {
 			cir.setReturnValue(false);
 		}
 		else {
+			if (abstractPiglin.getTicksFrozen() > abstractPiglin.getTicksRequiredToFreeze()) {
+				abstractPiglin.setTicksFrozen(0);
+			}
 			cir.setReturnValue(true);
 		}
 	}

@@ -6,7 +6,7 @@ logoFile="icon.png"
 
 [[mods]]
 modId="overworldpiglins"
-version="1.7"
+version="1.8"
 displayName="Overworld Piglins"
 displayURL="https://serilum.com/mod/overworld-piglins"
 authors="Serilum"
@@ -14,7 +14,7 @@ description='''Makes Piglins and Hoglins be able to survive in the overworld, un
 '''
 credits='''Thank you very much to my Membership sponsors for supporting the development of this mod:  
 
-Andrean Olgo, AnyankaT, aternosorg, Cherriesaurus, Linda Jansen, MWS, Tyler Behl   
+aternosorg, Cherriesaurus, Linda Jansen, losivart, MWS, Tyler Behl   
 
 If you would like to contribute too, check out https://serilum.com/donate Appreciate it! <3   
 '''
@@ -23,7 +23,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
     modId="collective"
     type="required"
     mandatory=true
-    versionRange="[8.40,)"
+    versionRange="[9.2,)"
     ordering="NONE"
     side="BOTH"
 
