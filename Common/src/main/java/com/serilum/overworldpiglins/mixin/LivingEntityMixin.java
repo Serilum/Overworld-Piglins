@@ -18,8 +18,12 @@ public class LivingEntityMixin {
 	public void hurt(ServerLevel serverLevel, DamageSource damageSource, float f, CallbackInfo ci) {
 		if (damageSource.is(DamageTypes.FREEZE)) {
 			LivingEntity livingEntity = (LivingEntity)(Object)this;
-			if (livingEntity.hasEffect(MobEffects.WEAKNESS)) {
-				if (livingEntity instanceof AbstractPiglin || livingEntity instanceof Hoglin) {
+			if (livingEntity instanceof AbstractPiglin || livingEntity instanceof Hoglin) {
+				if (livingEntity.hasEffect(MobEffects.WEAKNESS)) {
+					ci.cancel();
+				}
+				else if (livingEntity.getTicksFrozen() > livingEntity.getTicksRequiredToFreeze()) {
+					livingEntity.setTicksFrozen(0);
 					ci.cancel();
 				}
 			}
