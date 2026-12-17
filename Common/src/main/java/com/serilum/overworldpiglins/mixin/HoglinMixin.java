@@ -17,6 +17,9 @@ public class HoglinMixin {
 			cir.setReturnValue(false);
 		}
 		else {
+			if (hoglin.getTicksFrozen() > hoglin.getTicksRequiredToFreeze()) {
+				hoglin.setTicksFrozen(0);
+			}
 			cir.setReturnValue(true);
 		}
 	}
