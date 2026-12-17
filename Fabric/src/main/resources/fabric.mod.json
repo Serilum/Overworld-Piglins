@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "overworldpiglins",
-  "version": "1.7",
+  "version": "1.8",
 
   "name": "Overworld Piglins",
   "description": "Makes Piglins and Hoglins be able to survive in the overworld, unless they've got the Weakness effect.",
@@ -26,7 +26,7 @@
     "fabric-api": "*",
     "minecraft": ">=26.1",
     "java": ">=25",
-    "collective": ">=8.67"
+    "collective": ">=9.2"
   },
 
   "custom": {
@@ -44,10 +44,10 @@
 	  "If you would like to contribute too, check out https://serilum.com/donate",
 	  " ",
 	  "Membership sponsors:",
-	  " AnyankaT",
 	  " aternosorg",
 	  " Cherriesaurus",
 	  " Linda Jansen",
+	  " losivart",
 	  " MWS",
 	  " Tyler Behl"
   ]
